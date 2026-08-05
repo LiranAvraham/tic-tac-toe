@@ -11,3 +11,4 @@ def place_on_board(pos_y, pos_x, player_num):
     board[pos_y][pos_x] = users_info[player_num]
 
 # note: when checking board places check if its equal to X and O
+
